@@ -27,6 +27,7 @@ BuildRequires:	pkgconfig(gnome-keyring-1) >= 3.2.0
 BuildRequires:	pkgconfig(gsettings-desktop-schemas)
 BuildRequires:	pkgconfig(gstreamer-1.0) >= 1.0.0
 BuildRequires:	pkgconfig(gstreamer-plugins-base-1.0) >= 1.0.0
+BuildRequires:  pkgconfig(gstgtk4)
 BuildRequires:	pkgconfig(gthread-2.0)
 BuildRequires:	pkgconfig(gtk4) >= 4.18.5
 BuildRequires:	pkgconfig(ice)
